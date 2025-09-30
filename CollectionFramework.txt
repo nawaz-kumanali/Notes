@@ -1,0 +1,307 @@
++++++++ Collection Framework Library +++++++++
+______________________________________________
+
+
+### Collection Framework Library
+    * Collection Framework Library is a Library of pre-defined interfaces and implementation classes.
+    * The Collection Framework provides predefined implementation of the standard data structure.
+    * It provide ready made algorithms to operate on the data.
+    * Collection is objects of different class type.
+    * No restriction(limit) in size.
+    * Implemented using standard data structure.
+
+Q. What is Collection?
+    * Collection is a group of objects of same type of different type, which is used to maintain, manage, modigy and update the Objects.
+    * Collection doesn't have any limitation in size, it is a dynamic in nature and it can grow at runtime.
+
+# Types of Collection:
+    There are 4 types of Collection,
+    1. List
+    2. Queue
+    3. Set
+    4. Map
+
+
+# Pre-defined interfaces of Collection Framework:
+    1. List
+    2. Queue
+    3. Set
+    4. Map
+    5. Iterable
+    6. Iterator
+
+# Pre-defined implementation classes of Collection Framework
+    1. ArrayList
+    2. Vector
+    3. LinkedList
+    4. Stack
+    5. PriorityQueue
+    6. HashSet
+    7. LinkedHashSet
+    8. TreeSet
+    9. HashMap
+    10. HashTable
+    11. LinkedHashMap
+    12. TreeMap
+
+# Utility class of Collection Framework:
+    1. Collections
+
+# Arrays:
+    * Collection of homogenous types.
+    * Object[] arr; // support heterogenous type.
+
+# Data Structure:
+    * Storing data in a structured manner.
+    * Provide set of algorithms for operations.
+    * Algorithms are set of instructions written to perform operations on Data Structure.
+
+# Standard Data Structure & Algorithms:
+    1. Arrays
+    2. LinkedList
+    3. Stack
+    4. Queue
+    5. Map & Set
+    6. Tree
+    7. Graph
+    8. Dictionary
+
+### List ###
+    * Storing the elements with index is known as List.
+    * In List, all the elements will have the index.
+    * Each element is accessed based on its index.
+    * it is called ordered collection or indexed collection.
+    * In List, duplicate elements can be stored.
+    * The List allows, null values.
+    * The List maintains the order of insertion untill it is disturbed.
+
+# List Interface : 
+    * It defines the standard operation that can be performed on a List.
+    1. public boolean add(int index, Object element);
+    2. public Object remove(int index)
+    3. public Object set(int index, Object element)
+    4. public Object get(int index)
+    5. public ListIterator listIterator()
+    6. public List subList(int fromIndex, int toIndex)
+    7. public int indexOf(Object element)
+    8. public int lastIndexOf(Object element)
+
+    1. public boolean add(int index, Object element);
+        This method is used to insert the given element at a given index. If the index is not present the method throws Exception.
+
+    2. public Object remove(int index);
+        This method removes the element present in the given index, it returns the removed element reference.
+
+    3. public Object set(int index, Object element);
+        This method is used to replace an element in the given index by another element, it returns the removed element.
+
+    4. public Object get(int index);
+        This method is used to get reference present in the given index.
+
+    5. public ListIterator listIterator();
+        This method returns ListIterator type Object used to iterate the elements of the List.
+
+    6. public List subList(int fromIndex, int toIndex);
+        This method returns the partial List from the specified index till the specified end index excluding the element at the end index.
+
+    7. public int indexOf(Object element);
+        This method returns the index of first occurance of the given element in the List.
+
+    8. public int lastIndexOf(Object element);
+        This method returns the index of last occurance of the given element.
+
+
+# ArrayList: 
+    * ArrayList is a implementation class of List interface. 
+    * It provide the implementation to all the abstract methods of List & Collection interface.
+    * ArrayList class implements 3 marker interface,
+        1. Serializable
+        2. Clonable
+        3. RandomAccess
+    * ArrayList class contains overloaded constructor.
+    * The ArrayList uses resizable array data structure to store the elements.
+    * Whenever we create an object of ArrayList class, it internally create object class type array with default capacity of 10.
+    * We can create a ArrayList object by specifying the essential capacity, this can be done by using int parameter constructor.
+    * ArrayList l1 = new ArrayList();
+        " ArrayList Has-A array of object class type."
+        With default array capacity of 10.
+    * ArrayList l2 = new ArrayList(100);
+        Creating ArrayList with initial capacity of 100.
+    * In ArrayList class, toString() is overriden to return the elements with comma(,) seperation.
+    * ArrayList uses the resizable data structure when it grows with the formula,
+        newCapacity = (oldCapacity * 3/2) + 1
+
+    # Growing mechanism of ArrayList.
+    * Steps:
+        1. Create new ArrayList object with new capacity,
+        newCapacity = (oldCapacity * 3/2) + 1
+        2. Copy elements from old ArrayList to new ArrayList index wise.
+        3. Old reference changed to point to new ArrayList object.
+        4. Add new elements.
+
+# Vector:
+    * It is a implementation class of List interface & it is a legacy class.
+    * Vector & ArrayList functionalities are same.
+    * Vector is a thread safe class because vector class methods are synchronized.
+    * The vector grows by doubling capacity of vector.
+
+# LinkedList: 
+    * LinkedList is a implementation class of List interface.
+    * It implements 2 marker interfaces,
+        1. Serializable
+        2. Clonable.
+    * The LinkedList class uses doubly LinkedList Data Structure to store the elements.
+    * The LinkedList class also implements Queue interface hence LinkedList can be used as Queue also.
+    * ArrayList & LinkedList functionality wise they are similar but implementation wise they are different.
+# Difference between ArrayList & LinkedList
+    ArrayList: 
+        Store:  Sequential List
+        Access: faster 
+        insert: slower 
+        delete: slower
+        ArrayList can't be used as Queue.
+
+    LinkedList:
+        Store:  Non-Sequential List
+        Access: slower 
+        insert: faster 
+        delete: faster
+        LinkedList can be used as Queue because it implements Queue interface.
+
+______________________________________________________________________________________
+
+### MAP ###
+    * It is a collection of the key value pairs.
+    * The value is associated to key & stored in the map.
+    * Without key we can not access the value.
+    * Key must be unique and values can be duplicate.
+
+# Map interface: 
+    The Map interface defines the set of standard methods that can be operated on any types of Map.
+
+    1. public boolean put(Object key, Object value);
+    2. public Object get(Object key);
+    3. public Object remove(Object key);
+
+    1. public boolean put(Object key, Object value);
+        This method associated the given value with the given key & store in the map.
+        It makes a entry of key value pair in the Map.
+        If the key is duplicate, it removes the old value & associate the new value.
+
+    2. public Object get(Object key);
+        This method returns the reference to value associated with the key.
+
+    3. public Object remove(Object key);
+        This method removes the entire key value pair associated with specified key.
+        This method will reduce size of the Map.
+
+# HashMap:
+    * HashMap is implementation class of Map interface.
+    * It implements 2 marker interface,
+        1. Serializable
+        2. Clonable
+    * The HashMap uses HashTable Data Structure.
+    * The default capacity is 16, it grows based on the 'load factor' of the HashMap.
+    * The HashMap has overloaded constructor.
+    * HashMap h1 = new HashMap();
+        create empty HashTable with default capacity of 16.
+        default load factor of 0.75(based on fill ratio).
+
+        Rehashing : creating new HashTable with new capacity.(unknown)
+        Rehashing Time: Capacity * load factor
+        16*0.75  ==> 12 (This happen only when map is filled 75% ie for 16 size when it becomes 12 it start to Rehashing).
+    * HashMap h2 = new HashMap(100);
+        create an HashTable with given initial capacity of 100 and default load factor of 0.75.
+    * HashMap h3 = new HashMap(100, 0.9f);
+        create an HashTable with given initial capacity of 100 and load factor of 0.90.
+# LinkedHashMap:
+    * LinkedHashMap is a child class of HashMap.
+    * LinkedHashMap has same properties of HashMap with the only difference HashMap is not synchronized, LinkedHashMap is a synchronized hence LinkedHashMap is Thread safe.
+    * LinkedHashMap uses 2 Data Structures to store the pair of elements
+        1. LinkedList
+        2. HashTable
+    * LinkedHashMap maintains the order of insertion.
+
+# HashTable:
+    * HashTable is a implementation class of Map interface.
+    * It implements 2 marker interface,
+        1. Serializable
+        2. Clonable
+    * HashTable & HashMap uses same Data structure, the only difference is, in HashMap null is allowed as key or value but in HashTable null is not allowed.
+    * HashTable is also synchronized.
+
+### Set ###
+    * Storing the elements without duplicate is known as Set.
+    * Set is usually an unordered collection.
+    * Set elements are stored without index hence it not indexed collection.
+    * Set doesn't allow to insert duplicate elements.
+    * In the Set, we can store null element only once.
+    * HashSet is a type of Set which strictly doesn't maintain order of insertion.
+    * LinkedHashSet is a type of Set which doesn't support duplicate elements but maintain the order of insertion.
+    * TreeSet is a type of Set which doesn't allow duplicates elements but elements are stored in naturally sorted order(Ascending order).
+
+# HashSet:
+    * HashSet is a implementation class of Set interface.
+    * It implements 2 marker interfaces
+        1. Serializable
+        2. Clonable
+    * The HashSet internally uses HashMap object.
+    * Each HashSet object contains an instance of HashMap.
+    * When an element is added into the HashSet, the hashCode value of element becomes key and element becomes value of the HashMap.
+    * Since HashSet uses HashMap duplicate values are not allowed.
+    
+# LinkedHashSet:
+    * It is child class of HashSet.
+    * It uses hybrid Data Structure, which is a combination of LinkedList and HashMap.
+    * The capacity of this is 16, maintain the order of insertion.
+
+# TreeSet: 
+    * In TreeSet only comparable type objects are allowed.
+    * Internally add() method is casting elements like this,
+        Comparable comp = (Comparable)e1;
+    * Any object added to TreeSet is casted to Comparable type in order to sort element.
+    * TreeSet is a implementation class of SortedSet interface.
+    * TreeSet implements two marker interface,
+        1. Serializable
+        2. Clonable
+    * TreeSet follows Binary Tree Data Structure.
+    * Since TreeSet is a SortedSet, all the elements are arranged in a sorted order, the default sortin order is ascending order.
+    * In TreeSet, we can store only Comparable type object, if we try to store non-Comparable type object we get ClassCastException.
+    * Whenever an element is added into TreeSet, the element is compared with all the elements already present in the TreeSet and get arranged in ascending order.
+
+### Queue ###
+    * Queue is a type of Collection, where elements are processed in FIFO order.
+    * Generally a Queue is not a indexed.
+    * Queue allows duplicate but doesn't allow null.
+    * Generally in a Queue, the intermediate elements can not accessed untill we start removing the elements from head position.
+
+# Queue interface:
+    * The Queue interface defines standard methods that can be operated on any type of Queue.
+    * The Queue interface methods are,
+        // Used to insert element into Queue at tail end
+        1. public boolean offer(Object element);
+        2. public boolean add(Object element);
+
+        // Used to retrieve the head element of the Queue.
+        3. public Object peek();
+        4. public Object element();
+
+        // Used to remove the head element of the Queue.
+        5. public Object poll();
+        6. public Object remove();
+
+# PriorityQueue:
+    * PriorityQueue is a implementation class of Queue interface.
+    * It implements two marker interfaces,
+        1. Serializable
+        2. Clonable
+    * The PriorityQueue follows/uses Priority Heap Data Structure.
+    * The PriorityQueue allows to store same type of elements.
+    * The least element becomes head of the Queue.
+    * Default capacity of PriorityQueue is 11.
+    * The PriorityQueue stores the elements in unordered fashion.
+    * It process(remove) the element in a Priority order.
+    * By default, the least element gets highest Priority.
+    * On calling poll() on empty Queue return null whereas calling remove() on empty Queue throws NoSuchElementException.
+    * On calling peek() on empty Queue return null whereas calling element() on empty Queue throws NoSuchElementException
+

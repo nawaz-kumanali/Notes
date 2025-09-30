@@ -1,0 +1,518 @@
+
+===============================functions or methods===========================================================
+
+1) Functions:
+--> Functions are set of instruction or block of code which is used to perform some specific task.
+	* Functions are used for code re-usability.
+	* Functions are used for reducing the program complaxity.
+
+    Syntax :
+	access-specifier    access-modifier  return-type   function-name (Parameters)
+	{
+		// Statements
+	}
+
+
+2) Types of functions :
+-->	There are two types of functions
+ 		1)Built-in functions
+		2)user defined functions
+
+	1)Built-in functions:
+		Built-in functions are the functions that are defined by the java
+		Ex: nextInt(), System.out.println(), etc
+
+	2)User defined functions:
+		The functions that are defined by the user or programmer.
+		User-defined functions are:
+		1)return type without parameter
+		2)return type with parameter
+		3)without return type without parameter
+		4)without return type with parameter
+
+
+3) What is return type:
+-->
+	return type in function or method return the cursor to the calling function with or without value or data.
+	return type specify type of data the method is returning.
+	return keyword is used to return the value or cursor of return type.
+
+
+4) Calling and Called functions:
+-->
+	Calling Functions:
+		A function which is calling a another function is called calling function
+
+	Called Function:
+		A function which is called by a another function is called Called function.
+
+
+5) Recursive Functions:
+-->
+	A called function calling back the calling function is called recursive function.
+	A function calling itself
+	Recursive functions without conditions are very dangerous and infinite functions(leads to stackOverflowException)
+	but with the conditional is very usefull.
+
+
+6) Local variable:
+--> 
+	The variable which are declared inside the functions are called	local variables.
+	Local variable can't accessed from another functions.
+	Different functions can have same variable names.
+	Local variables must be initialized before using it.
+	Local variable doesn't have default values.
+
+
+
+
+==========================================OOPS===============================================================
+
+
+1) What is class?
+-->
+	Is a defination block used to define the states and behaviour of an object.
+	The non-static variables are used to define states and states method.
+	It is logical entity.
+	It is a Blueprint defining object structure.
+   	Contains fields (variables) and methods.
+   	Basis for creating instances.
+   	Encapsulation of related concepts.
+
+
+2) What is object?
+-->
+	Object is nothing but the physical entity having the states and behavior 
+	States reprsent information about object and it is also known as properties or attributes,
+	Behavior is nothing but the the operations can perform on the states of object.
+	Object is a instance of a class.
+	Real manifestation of a class.
+    	Holds specific data in its fields.
+   	Individual, distinct entity.
+   	Created using constructors.
+
+
+3) Static variable or class variable: 
+-->
+	Static variable declared using the 'static' keyword
+	They are associated with the class
+	They can access by using by the class name
+	Any modification done in other program changes its original value
+	Stored in class area of memory.
+	There exists only one copy per class in the memory.
+	Shared across all instances.
+   	Used for constants, shared data.
+
+
+4) Non-Static or instance Variable:
+--> 
+	Non static variable declared without using the static keyword
+	They are associated with the object
+	To access the non-static variable we have to create an object
+	Modification done in one object cant change values in other object.
+	There exists any n no of variables for n no of objects.
+	Instance-specific data.
+   	Distinct values for each object.
+   	Created when new instance is made.
+   	Accessible using object reference.
+   	Used for object properties.
+
+
+5) How to access static variable?
+-->
+   Using class name and dot notation.
+   ClassName.staticMemberName.
+
+
+6) How to access non-static variable?
+-->
+	By creating an object of class
+	with help of new keyword
+		classname instanceName = new Classname();
+	Utilize object reference and dot notation.
+   		instanceName.nonStaticMemberName.
+
+
+7) What is reference variable?
+-->
+	Reference variable are used to store the address of an object
+	Declared by using the class type
+	we can modify the data
+	Used to access to member of the object.
+	Used to interact with the object.
+    	Refer to objects indirectly.
+    	Enable polymorphism and inheritance.
+
+
+8) Member Variables vs. Local Variables:
+-->  
+	Member: Belong to class, instance scope.
+	Local: Belong to method, method scope.
+	Member: store state.
+	Local: short-lived.
+	Member: accessed through instances.
+	local variables are accessed directly within a method.
+	Member : contain defalult values.
+	local: doesn't contain defalult values.
+
+
+
+9) Creating Instance of Class:
+-->  	
+	Instantiate using 'new' keyword.
+   	ClassName instanceName = new ClassName();
+
+
+10) Difference between Static and Non-static Members:
+-->
+	Static shared among instances.
+   	Non-static unique to each instance.
+   	Static accessed via class name.
+   	Non-static accessed via object.
+	Static are present in class Area.
+	Non-static are present in heap area.
+	Static are loaded at compile time.
+	Non-static are loaded at run time.
+
+11) Example Usage of Static and Non-static Variables:
+-->    
+	Static: Math.PI for universal use.
+    Non-static: Object properties like name.
+
+
+12. Primitive Variables in Java:
+-->    
+	Hold basic data types directly.
+    	Declared with their data type.
+    	e.g., int, float, char.
+
+13. Non-primitive Variables (Reference Variables):
+-->   
+	Hold references to objects.
+    	Declared with class type.
+    	e.g., String, Object, CustomClass, interface, enum.
+
+14. Ways to Initialize Member Variables:
+-->   
+	Constructors: Customized initialization.
+    	Direct assignment: Inline initialization.
+    	Initialization blocks: Code blocks for setup.
+
+15. Static Blocks and Non-static Blocks:
+-->	
+	Static: Executed when class loads.
+    	Non-static: Run when instance is created.
+
+
+
+===========================================Constructors======================================================
+
+
+ Constructors:
+
+	Constructors are the special member or special method used to initialze the states or variable of class.
+	Every class has constructor,if user defined constructor is not present then it contain default constructor
+
+	Rules :- 
+	* Constructor name should be same as the class name.
+	* Should not have any return type not even void
+	* should not have any modifiers.
+	
+	Syntax :- 
+	<Access_Specifier> constructor_name (<Parameters>)
+	{
+		//initialization
+	}
+	
+
+	Types of Constructors :-
+
+	1) Default or compiler defined 
+	--> The constructor which is defined by compiler is called compiler defined or default constructor.
+
+	2)User defined :   
+	-->	It has two type:
+			1) Parameterized
+			2) Non-parameterized
+
+
+	Constructor Ovrloading : -
+	--> Defining the multiple constructor with same name and different parameters  is called  constructor overloading.
+	Parameter should be different in:-
+	* Type of parameter
+	* Sequence of parameter
+	* Length of parameter
+
+
+
+16. Constructors:
+    - Initialize objects and set state.
+    - Provide initial values for fields.
+    - Executed when 'new' keyword is used.
+    - No return type, named after class.
+    - Can be overloaded.
+    - Can't be overrided.
+
+17. Every Class Has Constructor:
+    - Yes, even if not explicitly written.
+    - Default constructor provided.
+
+18. Default Constructor:
+    - Provided by Java if not defined.
+    - Initializes fields with default values.
+    - No arguments passed.
+
+19. Parameterized Constructor:
+    - Accepts arguments during creation.
+    - Sets specific initial values.
+    - Allows customization.
+
+20. User-defined Constructor:
+    - Created by programmer.
+    - Tailored initialization logic.
+    - Can have various parameters.
+
+21. Constructor Overloading:
+    - Multiple constructors in a class.
+    - Different parameter lists.
+    - Creates flexibility in object creation.
+    - Enables diverse object initialization.
+
+22. 'this' Keyword:
+    - Refers to the current instance.
+    - Differentiates instance and local vars.
+    - Avoids naming conflicts.
+    - Used for self-reference.
+    - Used to call constructors.
+
+23. 'this()' Statement:
+    - Calls another constructor in the class.
+    - Used for constructor overloading.
+    - Reuses constructor code.
+
+24. Constructor Has No Return Type:
+    - No return type specified.
+    - Not even 'void'.
+
+25. 'new' Operator:
+    - Allocates memory for an object.
+    - Returns reference to that object.
+    - Used for dynamic memory allocation.
+
+26. Java Pass by Reference:
+    - Java uses pass by value.
+    - References are passed by value.
+    - References still point to the same object.
+
+27. Constructor Can't Be Static:
+    - Constructors can't have 'static' modifier.
+    - Static members are class-level, constructors are instance-specific.
+
+28. Constructor Inheritance:
+    - Constructors are not inherited.
+    - Subclass constructors call superclass constructors explicitly.
+    - Default superclass constructor is called implicitly.
+
+
+
+==============================================Inheritance=========================================
+
+
+
+Inheritance : - 
+
+
+ Inheritance :
+		Acquiring the attributes and States from the another class is called the inheritance,
+		By using the extends keyword
+		The class which is acquiring the properties is called the sub class or child class or derived class.
+		The class from which attributes and behaviour are being inherited is called the Super class or base class or parent class.
+
+		We can't inherits the private members or methods and static members.
+		we can't inherits the constructors.
+
+
+		How to Restrict the inheritance : -
+			To restricts some members to inherits we make them is private.
+			To restricts the class to inherits we make class as final.
+           
+			final:
+				if we make the states and behaviour as final we can inherit but we cant modify it.
+
+
+	Advantages of inheritance:-
+
+	*Avoid code duplication.
+	*Achieve code re-usability.
+	*Achieve Polymorphism.
+	*Achieve Generalization.
+
+
+	Types : -
+		
+		1)Single Inheritance : -
+		--> sub class inherits the members from one super class
+
+		2)Multi-level:-
+		--> subclass inherits the members from  super class which is a subclass of a super class.
+
+		3)Multiple : -
+		--> Sub class inherites the members from more than one super class.
+			But java doesnt support multiple inheritance
+
+			beacuse: Constructor chaining will fail because sub class can inherits from one super class,and leads to ambguity of diamond problems.
+
+		4)Hierarchical : -
+		--> super class properties  are inherited by more than one subclasses
+		
+		5)Hybrid:-
+		--> combination of any above three..(bc2 Java doesnt support multiple inheritance)
+
+
+
+
+===================================Method overloading========================================
+
+
+Method overloading:
+-->	Creating the 2 or more methods with same name with different parameters.
+	Parameters should different in type of parameter, Sequence of parameter, or Length of parameter.
+		
+
+
+==============================Method Over-riding================================================
+
+
+Method Over-riding:
+-->	Aquaring the methods from the super class and changing its implementation is called Method Over-riding.
+Rules :- 
+* There must be Is-A relationship between two classes.
+* Method should have same name,same return type ,same arguments
+* Access specifiers should be same or should have more/higher visibility.
+
+Note: Only applicabe for non-static methods. 
+	Static,private and constructor cant be over rided since they can't be inherited.
+
+
+====================================================Method Chaining==============================
+
+
+Method Chaining:-
+-->	Process of calling a method from another method.
+	
+
+Super:
+-->	Used to access the super class properties.
+
+this:
+-->	Used to store the address of current object.
+	Used to differentiate local and instance variable.
+
+super():
+--> Used to call the constructor from super class.
+	If the super class contain non-parameterized constructor then it is implicitly called by compiler.
+	It should be present at first line of every constructor.
+	Every constructor should have only one constructor calling.
+	If the super class doesn't contain non-parameterized constructor then user should explicitly call the super class constructor.I
+
+this():
+--> Used to call the constructor from same class.
+	It should be present at first line of every constructor.
+	Every constructor should have only one constructor calling.
+
+
+
+
+======================================Abstract Class====================================================
+
+
+Abstract Class:
+	* The class is class which is declared using the abstract keyword.
+	* The abstract class can have non-static and static members,concrete and abstract methods,constructors.
+	* The abstract method is optional.
+	* We cant create the object of the abstract class because the abstract method is not fully implemented or partially implemented.
+	* To create object of the class we have to follow the contract of abstract that is we have to make a 
+	  subclass and give body for the abstract method otherwise declare the sub class as abstract.
+	* Abstract class is not pure abstract body because it is contain the concarete methods.
+
+
+
+======================================================= Interface =========================================
+
+Interface:
+	* Interface is a java definition block used to declare the abstract method.
+	* Inside the interface method we can't declare the concrete method
+	* but we can define static concrete method(It is available since java 8)
+	* Interface Variables:
+		Static variable only allowed
+		The static variable by default is final.
+		We cant reinitialize the variables in interface.
+		By defalult variables are public, static and final.
+		
+	* Access Specifier:-
+		Only public access specifier allowed, if we dont initialize by default it is public.
+
+	* The empty interface is called the marker interface.
+
+	*Interface method:
+		Can only define non-static abstract methods.
+		By default the methods are public and abstract.
+
+
+
+============================================================Implementation Class===============================
+
+Implementation Class:
+	* The class which implements the abstract method is called implementation class.
+	* By using the implements keyword.
+	* Class must obey the contract of abstract[The class should provide the implementation or body for abstract method or class should be declare as abstract]
+	* The Class which is implementing the abstract method, methods should be declare as public otherwise compiler through an error.
+
+
+=========================================================Type Casting ============================================
+
+
+
+
+
+
+============================================================Polymorphism==========================================
+
+Polymorphism:- 
+	* An object showing different behaviours at different stages is called the Polymorphism.
+	* There are two types of polymorphism
+		1) Compiler time polymorphism    
+		2) Run time polymorphism
+
+		1) Compiler time polymorphism:-
+			The method declaration and method body is binded by the compiler. Since the binding is happened by the compiler so it is called as compile time polymorphism.
+	      	The example for the compile time polymorphism is method overloading.
+			Since the binding happen at compile time it is known called the early binding
+			The method declaration and body are binded together by using the parameters.
+	      	The method declaration and body can't be rebinded again so it is also called the static binding.
+
+		2) Runtime polymorphism:
+			The method declaration and method body is binded by the JVM. Since the binding is happened by the JVM at runtime it is called as runtime polymorphism.
+			The example for runtime polymorphism is method overriding.
+			Since the binding happen at runtime it is known called the late binding.
+			The method declaration and body are binded together by using the object.
+	      	The method declaration and body can be rebinded again so it is also called the dynamic binding.
+
+
+
+
+
+
+=============================================Abstarction========================================
+Abstraction:
+	Hiding the internal implementation details from another class program is known as abstartion.
+	The abstarction specify that hide internal implementation and show only the funtionality.
+	Rules:
+	* Identify the behaviours and create interface or abstract class
+	* Create imlements class
+	* Use the objects.
+
+
+
+
+

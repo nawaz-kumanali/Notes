@@ -1,0 +1,626 @@
+ # Data : Raw fact which describes the attribute of an entity.
+
+# Information : It is a collection of processed data.
+
+# Database : It is a collection of data or Information.
+
+# Advantages of Database:
+    1. We can easily create the information.
+    2. We can easily access the information.
+    3. We can easily modify the information.
+    4. We can easily delete the information.
+
+# DBMS : It is a software which is used to maintain the Database.
+
+# Types of DBMS:
+    1. Network model
+    2. Hierarchical model
+    3. Document model
+    4. Object model
+    5. Relational model
+
+    1. Network Based : 
+        It implicitly have a relation with all the database.
+
+    2. Hierarchical Based : 
+        It stores one database inside another database.
+
+    3. Document model : 
+        It is used to store the database in the form of files.
+
+    4. Object model : 
+        It is used to store the database in the form of entities.
+
+    5. Relational model : 
+        In RDBMS, data will stored in the form of tables.
+        Table : Table is combination of rows and columns.
+        Rows : It is known as horizontal cells.(attribute, properties, functionality)
+        Cell : Cell is a combination of single row and single column.
+
+# Relational Model:
+    It is used to build relation between multiple tables.
+
+
+# Difference between DBMS & RDBMS:
+
+    DBMS :  * Database Management System.
+            * DBMS stores the data in the form of the files.
+            * DBMS does not support multiuser simultaneously.
+            * Dbms does not support normalization.
+            * High data redundancy.
+            * Difficult to data modify.
+            * Take more time to access.
+
+    RDBMS : * Relational DBMS.
+            * RDBMS store the data in the form of tables.
+            * Support multiuser.
+            * Support normalization.
+            * Low data redundancy.
+            * Easy to access.
+            * Take less time to access.
+
+# SQL : 
+    * Structured Query Language.
+    * It is Language where we can perform tasks related to database or RDBMS.
+    * The task we can perform is known as CRUD operations.
+    * CRUD operations:
+        C --> Create / Insert
+        R --> Read / Access 
+        U --> Update / Delete 
+        D --> Drop / Delete
+
+    Q. Who invented SQL?
+    -> Raymond Boyce & Donald Chamberlin in year 1970.
+
+    * SQL was introduced by company called IBM(International Business Machine).
+    * The origin name of SQL is SEQUEL (Structured English Query Language).
+    * SEQUEL was changed to SQL by ANSI(American National Standard Institute).
+
+    Q. How to perform CRUD operations?
+    -> Therse are used to perform CRUD operations,
+        1. DDL : (Data Definition Language)
+        2. DML : (Data Manipulation Language)
+        3. DCL : (Data Control Language)
+        4. DQL : (Data Query Language)
+        5. TCL : (Transactional Control Language)
+
+
+# Datatypes :
+    Datatype is a type of data used to store values inside perticular columns.
+
+    Types of Datatypes : 
+    1. Char 
+    2. Varchar
+    3. Number
+    4. Date 
+    5. LOB
+
+    1. Char :
+        * This datatype is used to represent a to z, A to Z, 0 to 9, Special Characters($, #, !, ....) or everything in combination.
+        * Syntax :
+            Char(size)
+        * char is of fixed length.
+        * If the length is lesser than the mentioned size there will be no error but implicitly wastage of memory.
+        * Except number all other kind of values should be inserted within single quotes('').
+        * Value length should be greater than the mentioned size.
+        * Maximum size for the char is upto 2K.
+
+    2. Varchar : 
+        * varchar is used to represent a to z, A to Z, 0 to 9, Special Characters($, #, !, ....) or everything in combination.
+        * Syntax :
+            varchar(size)
+        * varchar is of variable length.
+        * There will be no wastage of memory.
+        * Value length should be greater than the mentioned size.
+        * Maximum size for the varchar is upto 2K.
+
+        varchar2:
+        * There is no Difference between varchar & varchar2 Except storage capacity.
+        * Maximum storage capacity for the varchar2 is upto 4K.
+
+    3. Date : 
+        * This date datatype is used to store date values.
+        * Syntax:
+            Date
+    
+    4. Number:
+        * This datatype is used tp represent the values in the form of integer/numbers.
+        * In this datatype we can store whole numbers or decimal numbers.
+        * Syntax :
+            Number(Precision, [Scale](Optional))
+        
+            Precision : It is used to store whole numbers.
+            Scale : It is used to insert decimal values.
+        
+        * Precision should be lesser than or equal to mentioned size.
+        * If the scale is mentioned precision values varies.
+        * Formula : 
+            Precision = Precision - Scale
+        * Example : Number(7, 2)
+            123456 --> 12345
+            123456 --> error
+            123.45 --> 123.45
+            123.456 --> 123.46
+            12345.6621 --> 12345.66
+            12345.6688 --> 12345.67
+    
+    5. LOB (Large Object):
+        * LOB is used to store huge values.
+        * We can store upto 4GB data.
+        * Types of LOB:
+            1. CLOB
+            2. BLOB
+
+            1. CLOB(Character Large Object):
+                CLOB is used to store huge data like PDF, Documents, Files etc.
+
+            2. BLOB (Binary Large Object):
+                BLOB is used to store data like images, video, audio etc.
+
+# Constraints : 
+    Constraints are rules given for perticular column to restrict the data.
+
+    Types of Constraints:
+    1. Unique
+    2. Not null
+    3. Check
+    4. Primary Key
+    5. Foreign Key
+
+    Constraints are optional.
+
+    1. Unique:
+        * Duplicate values are not allowed inside unique Constraint columns.
+        * Null values are allowed.
+
+    2. Not null:
+        * null values are not allowed if we use not null Constraint.
+        * Duplicate values are allowed.
+        * If we want to restrict the column with both unique & not null we must use both the Constraint simultaneously.
+
+    3. Check:
+        * It is used for extra validation.
+        * Syntax:
+            1. check(col-name = value)
+            2. check(func-name(col-name) = value)
+        * Ex :  
+                check(classroom = 10)
+                check(length(c_no) = 10)
+                check(reverse(name) = value)
+        * Check constrained can be used anywhere inside the table.
+
+    4. Primary Key:
+        * PK column acts as unique representing column in a table.
+        * PK column is a parent column in a table that is using PK we can fetch any other column in a table.
+        * PK is combination of unique & not null.
+        * We can have any number of other type of constrained in a table but we can have onlu one Primary Key column in a table.
+
+    5. Foreign Key:
+        * This constrained is used to build a relation between multiple tables.
+        * Parent table primary key column acts as a child tables Foreign key column.
+        * Foreign key column can accept duplicate values as well as null values.
+        * We can have multiple FK column in a table.
+        * Syntax : 
+            PT primary key col-name datatype, Foreign key(col-name) references PT(col-name)
+        * Ex : 
+            create table student(sid number(3) primary key, sname varchar(10), tid number(3) foreign key(t_id) references trainer(t_id));
+
+# STATEMENTS / COMMANDS / SUBSET / LANGUAGE 
+    1. DQL : Data Query Language
+                Select
+    2. DDL : Data Definition Language
+                create, drop, truncate, rename, alter
+    3. DML : Data Manipulation Language
+                insert, update, delete
+    4. DCL : Data Control Language
+                commit, savepoint, rollback
+    5. TCL : Transactional Control Language
+                Grant, Revoke
+
+1) DQL : 
+    Used to fetch data from the database.
+
+    1. Select : 
+        * Used to retrieve the data from the database & to display it.
+        * To retrieve the data we can have 3 ways
+            a. Projection :
+                * Used to retrieve the data just by selecting the column is known as projection.
+                * Syntax :  select */ distinct col-name expression/aliasing
+                            from table-name
+
+                Distinct:
+                    * Used to remove the application in the given columns.
+                    * Two distinct clause are not supported to be used in one select statemet.
+                    * We can apply distinct for more than one column.
+
+                Expression: 
+                    * Combination of operands & operators can be known as expression.
+
+                Aliasing:
+                    * Used to temporarily rename the col-name/table-name.
+                    * We have 3 ways to call aliasing
+                        1. using (as) : old-col-name as new-col-name
+                        2. using (space) : old-col-name new-col-name
+                        3. using ("") : old-col-name "new-col-name"
+
+            b. Selection :
+                * Used to retrieve the data by selecting both columns & rows.
+                * Syntax :  select */distinct col-name expression/aliasing
+                            from table-name
+                            where <condition>;
+                * Order of execution :
+                    1> from
+                    2> where - execute row by row
+                    3> select
+            
+                Note :
+                * You will get error as table/view doesn't exist because the user is given the name which is not present inside the database
+                * The user will get error as invalid identifier because of some col-name that as not mentioned correctly.
+                * Now rows selected is the output which gives the condition is not satisfied in table.
+
+                Where claus : 
+                * Used to filter the records
+                * where claus execute row by row process
+                * we can write n no. of condition inside the where claus
+
+# Operators:
+    * Used to perform operations between operands & produce the result.
+    * types are :
+        a. Arithmatic Operators : +, -, *, /
+            Used to perform arithmatic operation between two operands & produce two results.
+        b. Relational or comparison operators : <, >, <=, >=, =, !=(<>)
+            Used to compare the given values.
+        c. Logical operators : AND, OR, NOT 
+            AND : Displays records if all the conditions are satisfied.
+            OR : Displays record if anyone of the condition is true.
+            NOT : Used to give the opposite values where compared to RHS values.
+        d. Special Opeator : IS, IS NOT, IN, NOT IN, LIKE, NOT LIKE, BETWEEN, NOT BETWEEN
+            IS: * Used to evaluate null values.
+                * Syntax: col-name is null;
+            IS NOT: * Used to evaluate not null values.
+                * Syntax: col-name is not null;
+            IN: * Used to evaluate one or more values in a specified column.
+                * It selects the data only which is given in the RHS.
+                * col-name in (value1, value2, ....);
+            NOT IN: * Used to evaluate one or more values in specific column.
+                * NOT IN works same as IN operator but instead of selecting it rejects the values given in RHS.
+                * Syntax: col-name not in (value1, value2, ....);
+            LIKE:   * Used for pattern matching
+                    * Used to search for perticular given string.
+                    * Syntax: col-name like 'pattern';
+                    * There are 2 wildcards: 
+                        1. _ : which takes only one character.
+                        2. % : which take no character or one or more character.
+            NOT LIKE:   * Used for rejecting the pattern.
+                        * col-name not like 'pattern';
+            BETWEEN:    * Used for range purpose.
+                        * Syntax : col-name between lower-range and higher-range;
+            NOT BETWEEN:    * Opposite to between operator, instead of selecting the range values it rejects.
+                            * Syntax : col-name not between value1 and value2;
+2) DDL: (Data Definition Language)
+    * Used to create a Object/table structure.
+    * DDL is having direct connection with database, so it is auto commited.
+    * Whatever the changes we are doing in DDL all the changes are permanent inside the database.
+    * Note : Anything which is related to table structure we can use DDL statemets.
+    1. create : Used to create a table structure.
+    2. drop: 
+        * It is DDL statemet used to delete table.
+        * Once table is dropped it is present in the recyclebin.
+        * Syntax: drop table table-name;
+        * Note : Once you drop the table, the table structure, relations, constraints etc. everything will be dropped into recycle-bin.
+        * Once the table is in recycle bin we can have two options,
+            I. Restore using flashback.
+            II. Permanently delete using purge.
+        * Note: If you forget the table you have dropped you can call below query,
+                select * from recyclebin;
+            I. Flashback: 
+                * Used to restore the table if and only if the table present in the recyle bin.
+                * Syntax: flashback table table-name to before purge;
+                * Ex : flashback table emp3 to before drop;
+            II. Purge :
+                * Used to Permanently delete the table if and only if the table present in recycle bin.
+                * Syntax: purge table table-name;
+                * Ex: purge table emp3;
+            * Note : We can drop and Permanently delete at a time.
+                Syntax : drop table table-name purge;
+                Ex : drop table emp2 purge;
+    3. Truncate : 
+        * It is a DDL statemet/command.
+        * Used to delete all the record inside the table but table structure remain same.
+        * Once the table is truncated we are not able to restore the records.
+        * Syntax : truncate table table-name;
+    4. Rename: 
+        * It is DDL statemet.
+        * Used to rename the table-name;
+        * Syntax : rename old-table-name to new-table-name;
+    5. Alter:
+        * It is DDL statemet/command.
+        * Used to,
+            1> add a column/drop a column.
+            2> rename a col-name/rename a table-name.
+            3> change datatype and size of column.
+        * Note: 
+            * When we add a column by default the column will be added at last.
+            * When we want to change datatype for a column must be empty.
+        1> Syntax to add column using alter,
+            alter table table-name add col-name datatype(size) constraints;
+        2> Syntax to drop a column using alter,
+            alter table table-name drop column col-name;
+        3> Syntax to rename a col-name,
+            alter table table-name rename column old-col-name to new-col-name;
+        4> Syntax to rename a table using alter,
+            alter old-table-name rename to new-col-name;
+        5> Syntax to change the datatype with size,
+            alter table table-name modify col-name datatype(size);
+
+3) DML (Data Manipulation Language):
+    * Used to manage & manupalate the data inside the database.
+    * It is not directly connected to database.
+    * The DML changes are not permanent.
+    * it is not auto commited.
+    * To make DML changes as permanent use TCL statements/commands.
+    * There are 3 statements in DML,
+        1. INSERT : 
+            * Used to insert the values into the table.
+            * Syntax-1: Use when all the columns to be inserted,
+                        insert into table-name values(value1, value2, value3, ....);
+            * Syntax-2: Use when you want to insert values for perticular columns,
+                        insert into table-name(col-1, col-2, ...) values (value1, value2, ....);
+        2. UPDATE : 
+            * Used to update/change the values inside database.
+            * Syntax : update table-name set expression where <condition>;
+            * Note : for better performance use primary key in where condition.
+        3. DELETE : 
+            * Used to delete specific records or all the records.
+            * In case of deleting all the records truncate is faster than delete.
+            * All the records will be deleted but the table structure remains same.
+            * Syntax: delete from table-name where <condition>;
+
+4) TCL (Transactional Control Language):
+    * Used to control transaction done by the DML commands.
+    * TCL is applicable only for DML change.
+        1. COMMIT :
+            * Used to save the changes Permanently into database(DML changes Permanently saved/changed by using commit).
+            * Syntax: commit;
+        2. ROLLBACK :
+            * Used to get back the records upto saved transaction.
+            * Syntax : rollback;
+        3. SAVEPOINT :
+            * Used as restoration point.
+            * Syntax-1 : savepoint savepoint-name;
+            * Syntax-2 : rollback to savepoint-name;
+
+5) DCL (Data Control Language):
+    * Used to control the flow of data between users.
+    * There are 2 commands,
+        1. GRANT :
+            * Used to give permission to user.
+            * Syntax :  grant sql-statement 
+                        on table-name 
+                        to username;
+        2. REVOKE : 
+            * Used to take back permission from user.
+            * Syntax :  revoke sql-statement 
+                        on table-name 
+                        to username;
+
+# Functions/Methods :
+    * Set of instruction/block of code which is used to perform some spedific task.
+    * Functions contains:
+        1. Function name
+        2. arguments
+        3. return (expected return value)
+    * Types of Functions,
+        I. Single row function(SRF)
+        II. Multi row function(MRF)
+
+        I. Single row function:
+            * If the function takes n number of inputs it executes and produces n number of outputs.
+            * SRF() can be written in select, where, and order by.
+            * Types of SRF,
+                1. Character Function
+                    A. Case Manipulation
+                    B. Character Manipulation
+                2. Number Function
+                3. Date Function
+                4. Special Function
+                    A. Conversion SRF.
+                    A. General SRF
+
+                1. Character Function :
+                    * Takes character as a input and produce either alphabet or Number as output.
+                    * Note : Character function used to perform operation on given data which are characters.
+                    * There are two types,
+                        A. Case Manipulation Contains :
+                            a. UPPER() : 
+                                * Used to convert all the given data into uppercase.
+                                * Syntax : upper(arg1)
+                            b. LOWER() : 
+                                * Used to convert all the given data into lowercase.
+                                * Syntax : lower(arg1)
+                            c. INITCAP() :
+                                * Used to convert first letter into uppercase in each word.
+                                * Syntax : initcap(arg1)
+                        B. Character Manipulation Contains:
+                            a. LENGTH() :
+                                * Used to obtain the number of character present in the given data.
+                                * Syntax: length(arg1)
+                            b. REVERSE() :
+                                * Used to reverse the given value(data).
+                                * Syntax: reverse(arg1)
+                            c. CONCAT():
+                                * Used to merge the given string or data.
+                                * Syntax : concat(arg1, arg2)
+                            d. TRIM() :
+                                * Used to trim or remove the perticular character from the given string.
+                                * Syntax : trim(leading/trailing/both 'char' from string)
+                            e. REPLACE() : 
+                                * Used to replace  the given string.
+                                * Syntax : replace(arg1(mainString), arg2(searchString), arg3(replaceString))
+                            f. SUBSTR():
+                                * Used to extract part of the string.
+                                * Syntax : substr(mainString, startIndex, noOfCharacters)
+                            g. INSTR():
+                                * Used to display the position of the character, it returns index value of perticular occurance.
+                                * Syntax : instr(mainString, searchString, startIndex, noOfOccurance)
+                2. Number function:
+                    a. MOD():
+                        * Used to divide the arg1 by the arg2 and return remainder.
+                        * Syntax : mod(arg1, arg2)
+                    b. ROUND():
+                        * Used to round off the given data.
+                        * Syntax-1 : round(arg1)
+                        * Syntax-2 : round(arg1, arg2)
+                    c. TRUNC():
+                        * Used to remove decimal value.
+                        * Syntax: trunc(arg1)
+                    d. SQRT() : 
+
+                        * Used to return square root of the given number.
+                        * Syntax : sqrt(arg1)
+                    e. POWER():
+                        * Used to find exponential value.
+                        * Syntax: power(arg1, arg2)
+                    f. ABS():
+                        * Used to convert the negative values into positive values.
+                        * Syntax: abs(arg1)
+                3. Date Function:
+                    * Used to do operation based on given date.
+                    a. ADD_MONTHS():
+                        * Used to add months to the given date.
+                        * Syntax: add_months(arg1(date), arg2(noOfMonthsToBeAdded))
+
+                    b. MONTHS-BETWEEN():
+                        * Used to display the difference or months between the given dates.
+                        * Syntax : months_between(arg1, arg2)-->date
+
+                    c. LAST_DAY():
+                        * Used to display the last date of given date.
+                        * Syntax: last_day(arg1)
+
+                    d. EXTRACT():
+                        * Used to extract the exact month or year or day from given date.
+                        * Syntax: extract(day/month/year from current_date/sysdate/hiredate/...)
+
+                4. Special Function:
+                    A. General SRF:
+                        a. NVL() : 
+                            * Used to replace the value for null.
+                            * Used to overcome the drawback null values.
+                            * Syntax : nvl(arg1, arg2)
+                            * If the arg1 is null it substitute the arg2 else substitute the same.
+                        b. NVL2():
+                            * Used to overcome the drawback null values.
+                            * Syntax : nvl2(arg1, arg2, arg3)
+                            * If the arg1 is null it substitute the arg3.
+                            * If the arg1 is not null it substitute the arg2
+                    B. Conversion SRF:
+                        a. TO_CHAR():
+                            * Used to convert date type into date string.
+                            * Syntax : to_char(date, 'date_format')
+                            ** date_format is case sensitive.
+                        b. TO_DATE():
+                            * Used to convert date string to date type.
+                            * Syntax : to_date('date_string', 'date_type'(optional))
+        II. Group function/Aggregate/Multi-row function:
+            * It takes n number of inputs and then execute and produce one single output.
+            * MRF() ignore null values.
+            * Along with MRF() we can not include any other column name in select clause, if we want to include we must use some group by clause.
+            * MRF() can not written in the where clause.
+            * count() is the only function which takes * as an argument.
+
+            1. MAX() : 
+                *  Used to give the maximum value in the specific column.
+                * Syntax : max(arg1)
+            2. MIN() : 
+                *  Used to display the minimum value given to specific column.
+                * Syntax : min(arg1)
+            3. SUM():
+                * Used to obtain the total value of specific column.
+                * Syntax : sum(arg1)
+            4. AVG():
+                * Used to obtain the average of specific column.
+                * Syntax : avg(arg1)
+            5. COUNT():
+                * Used to obtain number of values present in the specific column.
+                * Syntax : count(arg1/*)
+                * Note : count() is the only function which takes * as an argument.
+
+# GROUP BY CLAUSE : 
+    * Used to group the records.
+    * After the group by any clause that executes, it execute in group by group.
+    * The col-name or expression which is written in group by clause can be included in the select clause with group function(MRF).
+    * Syntax :  select group function/group by expression
+                from table-name
+                where <condition>
+                group by expression;
+    * Order of execution :
+                1. from (r)
+                2. where (r)
+                3. group by
+                4. select (g)
+
+# HAVING CLAUSE : 
+    * Used to filter the group.
+    * Having clause is written after the group by clause.
+    * Used to write conditions based on the group function/MRF.
+    * Syntax :  
+	select group function/group by expression
+                from table-name
+                where <condition>
+                group by expression
+                having <condition>;
+    * Order of execution :
+                1. from (r)
+                2. where (r)
+                3. group by
+                4. having (g)
+                5. select (g)
+# Difference between Having & WHERE :
+    HAVING : 
+        * Used to filter the groups.
+        * Need group by to write Having clause.
+        * Written after group by.
+        * execute group by group.
+        * Used with select.
+        * MRF can be written in Having clause.
+    WHERE : 
+        * Used to filter the rows.
+        * Don't need group by to write where clause.
+        * Written before group by.
+        * execute row by row.
+        * Used with select, update, delete.
+        * MRF can't be written in where clause.
+
+# ORDER BY :
+    * Order by is used to sort the data according to ascending or descending order.
+    * By default order by sort the data in ascending order.
+    * Can give more than one columns in order by clause.
+    * Insted we can give column number to sort the data.
+    * When give more than one columns in order by clause, the preference will be given to first column.
+    * Can use both SRF & MRF in order by clause.
+    * When we give column number to sort the data it depends on the column name given in the select clause.
+    * Syntax-1: select group function/group by expression
+                from table-name
+                where <condition>
+                group by expression
+                having <condition>
+                order by col-1, col-2;
+    * Order of execution :
+                1. from (r)
+                2. where (r)
+                3. group by
+                4. having (g)
+                5. select (g)
+                6. order by (g)
+    * Syntax-2: select */distinct col-n
+                from table-name
+                order by col-1, col-2;
+    * Order of execution :
+                1. from 
+                2. select
+                3. distinct
+                4. order by
+                
+
+
